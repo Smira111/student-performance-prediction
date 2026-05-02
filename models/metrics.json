@@ -1,0 +1,14 @@
+{
+  "roc_auc": 0.9326,
+  "f1": 0.8935,
+  "brier": 0.1008,
+  "best_params": {
+    "n_estimators": 175,
+    "max_depth": 3,
+    "learning_rate": 0.2598641718549094,
+    "subsample": 0.9522572431465977,
+    "colsample_bytree": 0.603857138999153,
+    "reg_lambda": 0.6217863981056565,
+    "reg_alpha": 0.018740575815596294
+  }
+}
